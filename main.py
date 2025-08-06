@@ -7,7 +7,7 @@ import serial.tools.list_ports
 import vgamepad as vg
 
 parser = argparse.ArgumentParser(description='DJI Mavic 3 RC231, RC-N1)')
-parser.add_argument('-p', '--port', help='RC Serial Port', default="COM9")
+parser.add_argument('-p', '--port', help='RC Serial Port', default="COM5")
 
 args = parser.parse_args()
 gamepad = vg.VX360Gamepad()
